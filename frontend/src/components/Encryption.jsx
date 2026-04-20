@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ApiService } from '../services/api';
 
 function Encryption({ currentKey, addLog, addPerformanceData, addHistory }) {
-  const [message, setMessage] = useState('Hello ATBM NEU!');
+  const [message, setMessage] = useState('Hello ATBM!');
   const [encryptLoading, setEncryptLoading] = useState(false);
   const [decryptLoading, setDecryptLoading] = useState(false);
   const [ciphertext, setCiphertext] = useState(null);

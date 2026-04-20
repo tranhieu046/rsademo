@@ -110,7 +110,7 @@ with col1:
 
 with col2:
     st.subheader("2) Mã hóa / Giải mã (Packed Mode)")
-    msg = st.text_area("Thông điệp cần mã hóa", "Hello ATBM NEU!")
+    msg = st.text_area("Thông điệp cần mã hóa", "Hello ATBM!")
     colE, colD = st.columns(2)
     with colE:
         if st.button("Mã hóa"):
@@ -204,5 +204,4 @@ st.markdown("""
   - **Packed Mode**: Đóng gói nhiều byte vào một block (hiệu quả hơn)
 - Thực tế: dùng RSA-2048/3072+, OAEP & PSS **chuẩn** từ thư viện `cryptography`/`pycryptodome`.
 - Lưu ý RNG: đã dùng `secrets` module để sinh số ngẫu nhiên an toàn.
-- **Cảnh báo**: Không dùng cho mục đích sản xuất, chỉ để học tập và minh họa.
 """)
