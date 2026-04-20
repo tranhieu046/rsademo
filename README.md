@@ -1,7 +1,7 @@
 #  Dự án RSA Demo – Ứng dụng Mã hóa và Giải mã RSA
 
 > **Ứng dụng web minh họa thuật toán RSA**  
-> Bài tập lớn môn *An toàn & Bảo mật Thông tin* – Đại học Kinh tế Quốc dân (NEU)
+
 
 ---
 
